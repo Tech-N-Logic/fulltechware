@@ -345,13 +345,6 @@ p{margin:0}
 .proc__i p{color:var(--slate);font-size:.94rem}
 
 /* ============================================================
-   STACK
-   ============================================================ */
-.stack{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:3px;overflow:hidden}
-.stack__g{background:var(--card);padding:clamp(22px,2.4vw,30px)}
-.stack__g .label{margin-bottom:16px;color:var(--green-deep)}
-
-/* ============================================================
    TRACK RECORD — a service ledger, not a logo wall
    ============================================================ */
 .rec{border-top:2px solid var(--ink)}
@@ -438,9 +431,7 @@ p{margin:0}
   .hero__grid{grid-template-columns:1fr;align-items:start}
   .spec{max-width:520px}
   .head{grid-template-columns:1fr}
-  .stack{grid-template-columns:repeat(2,1fr)}
   .proc{grid-template-columns:repeat(2,1fr)}
-  .vert{grid-template-columns:repeat(2,1fr)}
   .rec__r{grid-template-columns:7.6em minmax(0,1fr)}
   .rec__d{grid-column:2/-1}
 }
@@ -479,8 +470,6 @@ p{margin:0}
 }
 @media (max-width:560px){
   .proc{grid-template-columns:1fr}
-  .stats{grid-template-columns:1fr}
-  .stack{grid-template-columns:1fr}
   .ft__grid{grid-template-columns:1fr}
   .spec__row{grid-template-columns:1fr;gap:3px}
   .lang button{padding:4px 6px}
@@ -783,82 +772,6 @@ p{margin:0}
   </div>
 
   <p class="rec__note" data-en="Professional history of team members, in direct employment or under contract. These companies are not presented as Fulltechware® clients or as an endorsement. Marks belong to their respective owners.">Histórico profissional de integrantes da equipe, em vínculo direto ou por contrato. As empresas não são apresentadas como clientes da Fulltechware® nem como endosso. As marcas pertencem aos respectivos titulares.</p>
-</section>
-
-<!-- ========================= INDUSTRIES ========================= -->
-<section class="wrap section" id="setores">
-  <div class="head">
-    <div>
-      <p class="label" data-en="Industries">Setores</p>
-      <h2 class="display" data-en="Where we have already shipped">Onde já entregamos</h2>
-    </div>
-    <p class="lede" data-en="Each of these has our code running in production — with the protocols and tooling that the sector actually demands.">Cada um destes tem código nosso rodando em produção — com os protocolos e as ferramentas que o setor realmente exige.</p>
-  </div>
-
-  <div class="vert">
-    <article class="vert__i rv">
-      <h3 class="vert__n" data-en="IoT and telemetry">IoT e telemetria</h3>
-      <ul class="chips chips--soft"><li>MQTT/Mosquitto</li><li>CAN/CANopen</li><li>TCP/UDP</li><li>RabbitMQ</li></ul>
-    </article>
-    <article class="vert__i rv rv-d1">
-      <h3 class="vert__n" data-en="Telecom, MVNO and VoIP">Telecom, MVNO e VoIP</h3>
-      <ul class="chips chips--soft"><li>SIP</li><li>RTP/RTSP</li><li>APIs SOAP</li><li>Azure</li></ul>
-    </article>
-    <article class="vert__i rv rv-d2">
-      <h3 class="vert__n" data-en="AI and computer vision">IA e visão computacional</h3>
-      <ul class="chips chips--soft"><li>OpenCV</li><li>PyTorch</li><li>NVIDIA Jetson</li><li>LLM / RAG</li></ul>
-    </article>
-    <article class="vert__i rv">
-      <h3 class="vert__n" data-en="Teleoperation and autonomous vehicles">Teleoperação e veículos autônomos</h3>
-      <ul class="chips chips--soft"><li>WebRTC</li><li>WebSockets</li><li>FFmpeg / GStreamer</li><li>ONVIF</li></ul>
-    </article>
-    <article class="vert__i rv rv-d1">
-      <h3 class="vert__n" data-en="Industrial automation">Automação industrial</h3>
-      <ul class="chips chips--soft"><li>C/C++</li><li>Qt/QML</li><li>Linux embarcado</li><li>Telemetria</li></ul>
-    </article>
-    <article class="vert__i rv rv-d2">
-      <h3 class="vert__n" data-en="Data and process automation">Dados e automação de processos</h3>
-      <ul class="chips chips--soft"><li>Python</li><li>Power BI / DAX</li><li>SQL</li><li>VBA</li></ul>
-    </article>
-  </div>
-</section>
-
-<!-- ========================= STACK ========================= -->
-<section class="wrap section" id="stack" style="padding-top:0">
-  <div class="head">
-    <div>
-      <p class="label" data-en="Stack">Stack</p>
-      <h2 class="display" data-en="Chosen for the problem, not for the trend.">Escolhida pelo problema, não pela moda.</h2>
-    </div>
-    <p class="lede" data-en="We work across several languages and runtimes so the decision stays technical: what fits the load, the team and the lifespan of the system.">Trabalhamos com várias linguagens e runtimes para que a decisão continue técnica: o que cabe na carga, no time e na vida útil do sistema.</p>
-  </div>
-
-  <div class="stack">
-    <div class="stack__g rv">
-      <p class="label" data-en="Languages">Linguagens</p>
-      <ul class="chips"><li>PHP</li><li>TypeScript</li><li>JavaScript</li><li>Go</li><li>Java</li><li>C#</li><li>Python</li><li>Ruby</li><li>C/C++</li></ul>
-    </div>
-    <div class="stack__g rv rv-d1">
-      <p class="label" data-en="Frameworks">Frameworks</p>
-      <ul class="chips"><li>Symfony</li><li>NestJS</li><li>Spring Boot</li><li>Gin</li><li>Laravel</li><li>ASP.NET</li><li>Express</li><li>Ruby on Rails</li><li>Angular</li><li>Vue.js</li><li>Electron</li></ul>
-    </div>
-    <div class="stack__g rv rv-d2">
-      <p class="label" data-en="Databases">Bancos de dados</p>
-      <ul class="chips"><li>PostgreSQL</li><li>Oracle</li><li>SQL Server</li><li>MySQL</li><li>MongoDB</li><li>Redis</li><li>Neo4j</li><li>SQLite</li></ul>
-    </div>
-    <div class="stack__g rv">
-      <p class="label" data-en="APIs &amp; integration">APIs e integração</p>
-      <ul class="chips"><li>REST</li><li>SOAP</li><li>GraphQL</li><li>gRPC</li><li>WebSockets</li><li>WebRTC</li><li>JWT</li><li>cURL</li></ul>
-    </div>
-    <div class="stack__g rv rv-d1">
-      <p class="label" data-en="Messaging &amp; real time">Mensageria e tempo real</p>
-      <ul class="chips"><li>RabbitMQ</li><li>MQTT/Mosquitto</li><li>SIP</li><li>RTP/RTSP</li><li>ONVIF</li><li>TCP/UDP</li></ul>
-    </div>
-    <div class="stack__g rv rv-d2">
-      <p class="label" data-en="Infra &amp; DevOps">Infra e DevOps</p>
-      <ul class="chips"><li>Linux</li><li>Docker / Compose</li><li>NGINX</li><li>Apache</li><li>Jenkins CI/CD</li><li>Git</li><li>GitLab</li><li>Shell Script</li><li>Cloud</li></ul>
-    </div>
-  </div>
 </section>
 
 <!-- ========================= CTA ========================= -->
