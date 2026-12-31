@@ -252,7 +252,10 @@ p{margin:0}
    ============================================================ */
 .svc{display:grid;grid-template-columns:repeat(6,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:3px;overflow:hidden}
 .svc__i{grid-column:span 2;background:var(--card);padding:clamp(24px,2.8vw,34px);display:flex;flex-direction:column;gap:11px;transition:background .2s ease}
-.svc__i:nth-child(4),.svc__i:nth-child(5){grid-column:span 3}
+.svc--4 .svc__i{grid-column:span 3}
+.svc__i .svc__q{color:var(--ink);font-weight:500}
+.svc__out{margin-top:auto;padding-top:14px;border-top:1px solid var(--line)}
+.svc__out b{display:block;font-family:var(--mono);font-size:.66rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--green-deep);margin-bottom:4px}
 .svc__i:hover{background:#F7F9F6}
 .svc__n{font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;color:var(--green-deep)}
 .svc__i p{color:var(--slate);font-size:.95rem}
@@ -464,7 +467,7 @@ p{margin:0}
   .pos__i{border-right:0;border-bottom:1px solid var(--line)}
   .pos__i:last-child{border-bottom:0}
   .svc{grid-template-columns:1fr}
-  .svc__i,.svc__i:nth-child(4),.svc__i:nth-child(5){grid-column:span 1}
+  .svc__i,.svc--4 .svc__i{grid-column:span 1}
   .cta__in{grid-template-columns:1fr}
   .ft__grid{grid-template-columns:1fr 1fr}
   .vert{grid-template-columns:1fr}
@@ -593,6 +596,55 @@ p{margin:0}
   </div>
 </section>
 
+<!-- ========================= SERVICES ========================= -->
+<section class="wrap section" id="solucoes">
+  <div class="head">
+    <div>
+      <p class="label" data-en="Solutions">Soluções</p>
+      <h2 class="display" data-en="The problem you have. What we do about it.">O problema que você tem. O que fazemos com ele.</h2>
+    </div>
+    <p class="lede" data-en="Four lines of work, hired separately or in sequence. Each one starts from an operational problem.">Quatro frentes que podem ser contratadas separadamente ou em sequência. Cada uma começa por um problema da operação.</p>
+  </div>
+
+  <div class="svc svc--4">
+    <article class="svc__i rv">
+      <p class="svc__n">S01</p>
+      <h3 data-en="Legacy system modernization and customization">Atualização e personalização de sistemas legados</h3>
+      <p class="svc__q" data-en="“The system is old, nobody wants to touch it and the company depends on it.”">“O sistema é antigo, ninguém quer mexer e a empresa depende dele.”</p>
+      <p data-en="We update the system piece by piece, fix what is fragile and adapt screens, rules and reports to the way your company works today.">Atualizamos o sistema por partes, corrigimos o que é frágil e adaptamos telas, regras e relatórios ao jeito que sua empresa trabalha hoje.</p>
+      <p class="svc__out"><b data-en="What you get">O que você recebe</b><span data-en="The system you know, up to date, documented and ready to change again.">O sistema que você conhece, atualizado, documentado e pronto para mudar de novo.</span></p>
+    </article>
+    <article class="svc__i rv rv-d1">
+      <p class="svc__n">S02</p>
+      <h3 data-en="Systems integration">Integração de sistemas</h3>
+      <p class="svc__q" data-en="“We type the same information in three places.”">“Digitamos a mesma informação em três lugares.”</p>
+      <p data-en="We connect ERP, CRM, finance, store, spreadsheets and third-party services so data flows without retyping.">Conectamos ERP, CRM, financeiro, loja, planilhas e serviços de terceiros para que os dados circulem sem redigitação.</p>
+      <p class="svc__out"><b data-en="What you get">O que você recebe</b><span data-en="Systems that exchange data, with a record of what went through and an alert when something fails.">Sistemas que trocam dados entre si, com registro do que passou e aviso quando algo falha.</span></p>
+    </article>
+    <article class="svc__i rv">
+      <p class="svc__n">S03</p>
+      <h3 data-en="Information centralization">Centralização de informações</h3>
+      <p class="svc__q" data-en="“Every department has a different number.”">“Cada área tem um número diferente.”</p>
+      <p data-en="We bring data scattered across systems, files and spreadsheets into a single base, with clear access rules.">Reunimos dados espalhados em sistemas, arquivos e planilhas em uma base única, com regras claras de acesso.</p>
+      <p class="svc__out"><b data-en="What you get">O que você recebe</b><span data-en="One place to look, with dashboards and reports drawn from the same source.">Um só lugar para consultar, com painéis e relatórios que partem da mesma fonte.</span></p>
+    </article>
+    <article class="svc__i rv rv-d1">
+      <p class="svc__n">S04</p>
+      <h3 data-en="Applied artificial intelligence">Inteligência artificial aplicada</h3>
+      <p class="svc__q" data-en="“We want to use AI but don't know where it helps.”">“Queremos usar IA, mas não sabemos onde ela ajuda.”</p>
+      <p data-en="We identify the tasks where AI pays off: document search, customer service, triage, image reading and routine automation.">Identificamos tarefas em que a IA compensa: busca em documentos, atendimento, triagem, leitura de imagens e automação de rotinas.</p>
+      <p class="svc__out"><b data-en="What you get">O que você recebe</b><span data-en="AI inside the systems your team already uses, with your data and human review where needed.">IA dentro dos sistemas que sua equipe já usa, com seus dados e revisão humana onde for necessária.</span></p>
+    </article>
+  </div>
+
+  <div class="prax rv">
+    <p class="label" data-en="Ways to hire us">Formas de contratar</p>
+    <ul class="chips">
+      <li data-en="Custom project">Projeto sob medida</li><li data-en="Customized product">Produto personalizado</li><li data-en="Ready-to-use product">Produto pronto para uso</li><li data-en="Consulting">Consultoria</li><li data-en="Support and maintenance">Suporte e manutenção</li>
+    </ul>
+  </div>
+</section>
+
 <!-- ========================= TRACK RECORD ========================= -->
 <section class="wrap section" id="empresas">
   <div class="head">
@@ -648,45 +700,6 @@ p{margin:0}
     <div class="stats__i rv rv-d1"><p class="stats__n">4</p><p class="stats__l" data-en="Companies with systems in production">Empresas com sistema em produção</p></div>
     <div class="stats__i rv rv-d2"><p class="stats__n">6</p><p class="stats__l" data-en="Industries served">Setores atendidos</p></div>
     <div class="stats__i rv rv-d3"><p class="stats__n">8</p><p class="stats__l" data-en="Modules in Tech N' Logic®">Módulos na Tech N' Logic®</p></div>
-  </div>
-</section>
-
-<!-- ========================= SERVICES ========================= -->
-<section class="wrap section" id="servicos" style="padding-top:0">
-  <div class="head">
-    <div>
-      <p class="label" data-en="Services">Serviços</p>
-      <h2 class="display" data-en="Five ways to hire us. One team.">Cinco formas de contratar. Um time só.</h2>
-    </div>
-    <p class="lede" data-en="Every engagement runs on the same engineering standard, whether it is a system written from scratch or a license that goes live next week.">Todo trabalho segue o mesmo padrão de engenharia — seja um sistema escrito do zero ou uma licença que entra no ar na semana que vem.</p>
-  </div>
-
-  <div class="svc">
-    <article class="svc__i rv">
-      <p class="svc__n">S01</p>
-      <h3 data-en="Custom development">Desenvolvimento sob medida</h3>
-      <p data-en="Systems and programs written from scratch for requirements no off-the-shelf product covers.">Sistemas e programas criados do zero para requisitos que nenhum produto de prateleira cobre.</p>
-    </article>
-    <article class="svc__i rv rv-d1">
-      <p class="svc__n">S02</p>
-      <h3 data-en="Customizable licensing">Licenciamento customizável</h3>
-      <p data-en="Ready solutions we adapt to your context, your rules and the way your operation already works.">Soluções prontas que adaptamos ao seu contexto, às suas regras e ao jeito que sua operação já funciona.</p>
-    </article>
-    <article class="svc__i rv rv-d2">
-      <p class="svc__n">S03</p>
-      <h3 data-en="Ready-to-use licensing">Licenciamento pronto para uso</h3>
-      <p data-en="Closed software with fast rollout and high performance, with no customization phase.">Software fechado, de implantação rápida e alta performance, sem etapa de customização.</p>
-    </article>
-    <article class="svc__i rv">
-      <p class="svc__n">S04</p>
-      <h3 data-en="IT consulting">Consultoria em TI</h3>
-      <p data-en="Specialist support to get more out of the technology you already pay for and to cut waste from your processes.">Apoio especializado para extrair mais da tecnologia que você já paga e tirar o desperdício dos seus processos.</p>
-    </article>
-    <article class="svc__i rv rv-d1">
-      <p class="svc__n">S05</p>
-      <h3 data-en="Support and maintenance">Suporte e manutenção</h3>
-      <p data-en="Preventive and corrective maintenance, continuous technical support and the everyday IT work that keeps systems running.">Manutenção preventiva e corretiva, suporte técnico contínuo e os serviços de TI que mantêm o sistema no ar.</p>
-    </article>
   </div>
 </section>
 
