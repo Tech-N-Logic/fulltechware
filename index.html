@@ -367,15 +367,16 @@ p{margin:0}
 
 
 /* ============================================================
-   INDUSTRIES
+   COMPANIES + FOUNDERS
    ============================================================ */
-.vert{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:3px;overflow:hidden}
-.vert__i{background:var(--card);padding:clamp(22px,2.5vw,30px);display:flex;flex-direction:column;gap:14px;transition:background .2s ease}
-.vert__i:hover{background:#F7F9F6}
-.vert__n{font-family:var(--display);font-weight:700;font-stretch:110%;letter-spacing:-.022em;font-size:1.16rem;line-height:1.14;margin:0}
+.duo{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:3px;overflow:hidden}
+.duo--3{grid-template-columns:repeat(3,1fr);margin-top:clamp(28px,3.2vw,44px)}
+.duo__i{background:var(--card);padding:clamp(24px,2.8vw,34px);display:flex;flex-direction:column;gap:10px}
+.duo__i p:not(.label){color:var(--slate);font-size:.95rem}
+.duo__i .label{color:var(--green-deep)}
 
 /* ============================================================
-   CHIPS (shared: stack, industries, practices)
+   CHIPS
    ============================================================ */
 .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:7px}
 .chips li{
@@ -462,8 +463,7 @@ p{margin:0}
   .svc__i,.svc--4 .svc__i{grid-column:span 1}
   .cta__in{grid-template-columns:1fr}
   .ft__grid{grid-template-columns:1fr 1fr}
-  .vert{grid-template-columns:1fr}
-  .stats{grid-template-columns:repeat(2,1fr)}
+  .duo,.duo--3{grid-template-columns:1fr}
   .rec__r{grid-template-columns:1fr;gap:9px;padding-inline:0}
   .rec__d{grid-column:1/-1}
   .rec__p{padding-top:0}
@@ -723,6 +723,48 @@ p{margin:0}
     </div>
 
     <p class="board__note" data-en="FullTech · FullChain is the cryptocurrency and blockchain application inside Tech Bank. Tech Bank and FullTech · FullChain are under research and development and are not an offer of financial services.">FullTech · FullChain é a aplicação de criptomoedas e blockchain dentro do Tech Bank. Tech Bank e FullTech · FullChain estão em pesquisa e desenvolvimento e não constituem oferta de serviços financeiros.</p>
+  </div>
+</section>
+
+<!-- ========================= COMPANY ========================= -->
+<section class="wrap section" id="empresa">
+  <div class="head">
+    <div>
+      <p class="label" data-en="Company">Empresa</p>
+      <h2 class="display" data-en="Two companies, defined roles.">Duas empresas, papéis definidos.</h2>
+    </div>
+    <p class="lede" data-en="Founded in 2026 in Belo Horizonte. One company serves and delivers; the other researches and develops what becomes a product.">Fundada em 2026, em Belo Horizonte. Uma empresa atende e entrega; a outra pesquisa e desenvolve o que vira produto.</p>
+  </div>
+
+  <div class="duo">
+    <article class="duo__i rv">
+      <p class="label" data-en="Solutions and products">Soluções e produtos</p>
+      <h3>Fulltechware®</h3>
+      <p data-en="The company you hire: projects, licenses, support and billing.">É com ela que você contrata: projetos, licenças, suporte e faturamento.</p>
+    </article>
+    <article class="duo__i rv">
+      <p class="label" data-en="Research and development">Pesquisa e desenvolvimento</p>
+      <h3>Tech N' Logic®</h3>
+      <p data-en="Research, prototypes and evolution of the platform Fulltechware® takes to market.">Pesquisa, protótipos e evolução da plataforma que a Fulltechware® leva ao mercado.</p>
+    </article>
+  </div>
+
+  <div class="duo duo--3">
+    <article class="duo__i rv">
+      <p class="label" data-en="R&amp;D Director · Founder">Diretor de P&amp;D · Fundador</p>
+      <h3>Raphael Santos</h3>
+      <p data-en="Research, solution architecture and product evolution.">Pesquisa, arquitetura de soluções e evolução dos produtos.</p>
+    </article>
+    <article class="duo__i rv">
+      <p class="label" data-en="IT Director · Founder">Diretor de TI · Fundador</p>
+      <h3>Rogério Peixoto</h3>
+      <p data-en="Information technology and systems operation.">Tecnologia da informação e operação dos sistemas.</p>
+    </article>
+    <article class="duo__i rv">
+      <p class="label" data-en="Commercial Director · Founder">Diretor Comercial · Fundador</p>
+      <h3>Vinícius Lima</h3>
+      <p data-en="Client relationships, proposals and partnerships.">Relacionamento com clientes, propostas e parcerias.</p>
+    </article>
   </div>
 </section>
 
