@@ -372,10 +372,6 @@ p{margin:0}
   text-transform:uppercase;color:var(--slate);line-height:1.75;max-width:78ch;
 }
 
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:3px;overflow:hidden;margin-top:clamp(28px,3.2vw,44px)}
-.stats__i{background:var(--card);padding:clamp(20px,2.3vw,28px)}
-.stats__n{font-family:var(--display);font-weight:800;font-stretch:118%;letter-spacing:-.04em;line-height:1;font-size:clamp(1.95rem,1.2rem + 2.2vw,2.9rem)}
-.stats__l{font-family:var(--mono);font-size:.645rem;letter-spacing:.12em;text-transform:uppercase;color:var(--slate);margin-top:12px;line-height:1.55}
 
 /* ============================================================
    INDUSTRIES
@@ -685,64 +681,6 @@ p{margin:0}
 
 </section>
 
-<!-- ========================= TRACK RECORD ========================= -->
-<section class="wrap section" id="empresas">
-  <div class="head">
-    <div>
-      <p class="label" data-en="Track record">Trajetória</p>
-      <h2 class="display" data-en="Companies that trust us">Empresas que confiam em nós</h2>
-    </div>
-    <p class="lede" data-en="Systems our engineering has put into production since 2020 — in IoT, telecom, AI and autonomous vehicles. Listed as delivery history, in direct employment or under contract.">Sistemas que nossa engenharia colocou em produção desde 2020 — em IoT, telecom, IA e veículos autônomos. Listadas como histórico de entrega, em vínculo direto ou por contrato.</p>
-  </div>
-
-  <div class="rec">
-    <article class="rec__r rv">
-      <p class="rec__p">2026 — <span data-en="present">atual</span></p>
-      <div>
-        <h3 class="rec__n">SEESTEC Engenharia e Tecnologia</h3>
-        <p class="rec__s" data-en="AI · IoT · Autonomous vehicles">IA · IoT · Veículos autônomos</p>
-      </div>
-      <p class="rec__d" data-en="APIs, web services and integration routines for AI, IoT, remote teleoperation and autonomous vehicles, with real-time communication over WebRTC, WebSockets, RTP/RTSP and MQTT.">APIs, serviços web e rotinas de integração para IA, IoT, teleoperação remota e veículos autônomos, com comunicação em tempo real sobre WebRTC, WebSockets, RTP/RTSP e MQTT.</p>
-    </article>
-
-    <article class="rec__r rv">
-      <p class="rec__p">2025 — 2026</p>
-      <div>
-        <h3 class="rec__n">ARQIA Telecom &amp; IoT Latam</h3>
-        <p class="rec__s" data-en="Telecom · MVNO · VoIP">Telecom · MVNO · VoIP</p>
-      </div>
-      <p class="rec__d" data-en="REST and SOAP APIs plus integration routines for IoT, MVNO and VoIP environments, built on C#/.NET, PHP/Laravel, SQL Server and Azure services.">APIs REST e SOAP e rotinas de integração para ambientes de IoT, MVNO e VoIP, sobre C#/.NET, PHP/Laravel, SQL Server e serviços Azure.</p>
-    </article>
-
-    <article class="rec__r rv">
-      <p class="rec__p">2023 — 2024</p>
-      <div>
-        <h3 class="rec__n">SITECH Brazil</h3>
-        <p class="rec__s" data-en="Teleoperation · Industrial automation">Teleoperação · Automação industrial</p>
-      </div>
-      <p class="rec__d" data-en="Imaging systems for teleoperation and remote control of autonomous vehicles, in C/C++, Qt/QML and MQTT, over CAN/CANopen telemetry networks.">Sistemas de imagem para teleoperação e controle remoto de veículos autônomos, em C/C++, Qt/QML e MQTT, sobre redes de telemetria CAN/CANopen.</p>
-    </article>
-
-    <article class="rec__r rv">
-      <p class="rec__p">2020 — 2023</p>
-      <div>
-        <h3 class="rec__n">Sotreq · CAT Latam</h3>
-        <p class="rec__s" data-en="Data · Process automation">Dados · Automação de processos</p>
-      </div>
-      <p class="rec__d" data-en="Process automation and data analysis tooling in Python and SQLite, plus KPIs and dashboards in Power BI, DAX and VBA.">Ferramentas de automação de processos e análise de dados em Python e SQLite, além de KPIs e dashboards em Power BI, DAX e VBA.</p>
-    </article>
-  </div>
-
-  <p class="rec__note" data-en="Projects delivered by Fulltechware® professionals, in direct employment or under contract. The marks cited belong to their respective owners and are shown as delivery history, not as an endorsement.">Projetos entregues por profissionais da Fulltechware®, em vínculo direto ou por contrato. As marcas citadas pertencem aos respectivos titulares e constam como histórico de entrega, não como endosso.</p>
-
-  <div class="stats">
-    <div class="stats__i rv"><p class="stats__n">2020</p><p class="stats__l" data-en="Shipping software since">Entregando software desde</p></div>
-    <div class="stats__i rv rv-d1"><p class="stats__n">4</p><p class="stats__l" data-en="Companies with systems in production">Empresas com sistema em produção</p></div>
-    <div class="stats__i rv rv-d2"><p class="stats__n">6</p><p class="stats__l" data-en="Industries served">Setores atendidos</p></div>
-    <div class="stats__i rv rv-d3"><p class="stats__n">8</p><p class="stats__l" data-en="Modules in Tech N' Logic®">Módulos na Tech N' Logic®</p></div>
-  </div>
-</section>
-
 <!-- ========================= PLATFORM (signature) ========================= -->
 <section class="ink" id="plataforma">
   <div class="wrap section">
@@ -797,6 +735,54 @@ p{margin:0}
 
     <p class="board__note" data-en="FullTech · FullChain is the cryptocurrency and blockchain application inside Tech Bank. Tech Bank and FullTech · FullChain are under research and development and are not an offer of financial services.">FullTech · FullChain é a aplicação de criptomoedas e blockchain dentro do Tech Bank. Tech Bank e FullTech · FullChain estão em pesquisa e desenvolvimento e não constituem oferta de serviços financeiros.</p>
   </div>
+</section>
+
+<!-- ========================= TRACK RECORD ========================= -->
+<section class="wrap section" id="experiencia" style="padding-top:0">
+  <div class="head">
+    <div>
+      <p class="label" data-en="Team experience">Experiência da equipe</p>
+      <h2 class="display" data-en="The company is new. The experience isn't.">A empresa é nova. A experiência, não.</h2>
+    </div>
+    <p class="lede" data-en="Fulltechware® was founded in 2026. Before and alongside it, our team has been solving problems like these since 2020.">A Fulltechware® nasceu em 2026. Antes e em paralelo a ela, nossa equipe resolveu problemas como estes, desde 2020.</p>
+  </div>
+
+  <div class="rec">
+    <article class="rec__r rv">
+      <p class="rec__p">2026 — <span data-en="present">atual</span></p>
+      <div>
+        <h3 class="rec__n">SEESTEC Engenharia e Tecnologia</h3>
+        <p class="rec__s" data-en="AI · IoT · Autonomous vehicles">IA · IoT · Veículos autônomos</p>
+      </div>
+      <p class="rec__d" data-en="Integration between internal and third-party systems, AI and real-time communication to operate equipment remotely.">Integração entre sistemas internos e de terceiros, IA e comunicação em tempo real para operar equipamentos a distância.</p>
+    </article>
+    <article class="rec__r rv">
+      <p class="rec__p">2025 — 2026</p>
+      <div>
+        <h3 class="rec__n">ARQIA Telecom &amp; IoT Latam</h3>
+        <p class="rec__s" data-en="Telecom · IoT">Telecom · IoT</p>
+      </div>
+      <p class="rec__d" data-en="Systems integration and maintenance of telephony and connected-device platforms.">Integração de sistemas e manutenção de plataformas de telefonia e dispositivos conectados.</p>
+    </article>
+    <article class="rec__r rv">
+      <p class="rec__p">2023 — 2024</p>
+      <div>
+        <h3 class="rec__n">SITECH Brazil</h3>
+        <p class="rec__s" data-en="Teleoperation · Industrial automation">Teleoperação · Automação industrial</p>
+      </div>
+      <p class="rec__d" data-en="Image transmission and remote vehicle control, connecting software to machine networks.">Transmissão de imagem e controle remoto de veículos, conectando software às redes das máquinas.</p>
+    </article>
+    <article class="rec__r rv">
+      <p class="rec__p">2020 — 2023</p>
+      <div>
+        <h3 class="rec__n">Sotreq · CAT Latam</h3>
+        <p class="rec__s" data-en="Data · Process automation">Dados · Automação de processos</p>
+      </div>
+      <p class="rec__d" data-en="Automation of manual routines and centralization of indicators in dashboards for commercial decisions.">Automação de rotinas manuais e centralização de indicadores em painéis para decisões comerciais.</p>
+    </article>
+  </div>
+
+  <p class="rec__note" data-en="Professional history of team members, in direct employment or under contract. These companies are not presented as Fulltechware® clients or as an endorsement. Marks belong to their respective owners.">Histórico profissional de integrantes da equipe, em vínculo direto ou por contrato. As empresas não são apresentadas como clientes da Fulltechware® nem como endosso. As marcas pertencem aos respectivos titulares.</p>
 </section>
 
 <!-- ========================= INDUSTRIES ========================= -->
