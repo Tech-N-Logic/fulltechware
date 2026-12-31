@@ -279,7 +279,7 @@ p{margin:0}
   grid-template-areas:
     "cloud core     core  tools"
     "more  core     core  market"
-    "trade business bank  chain";
+    "trade business bank  bank";
 }
 .mod{
   grid-area:var(--a);position:relative;text-align:left;
@@ -296,13 +296,18 @@ p{margin:0}
 .mod__nm{font-family:var(--display);font-weight:700;font-stretch:108%;font-size:1.02rem;letter-spacing:-.02em;line-height:1.12}
 .mod__rl{font-family:var(--mono);font-size:.63rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.58);margin-top:auto}
 .mod--sub{border-style:dashed}
+/* FullTech · FullChain lives inside Tech Bank */
+.bank{grid-area:bank;position:relative;display:grid;grid-template-columns:1fr 1fr;gap:12px;border:1px solid rgba(255,255,255,.14);border-radius:3px;padding:8px}
+.bank::before{content:"";position:absolute;background:rgba(255,255,255,.16)}
+.bank .mod{grid-area:auto}
+.bank .mod--sub::before{left:-13px;top:50%;width:13px;height:1px}
 
 /* bus connectors */
 .mod::before{content:"";position:absolute;background:rgba(255,255,255,.16);transition:background .2s ease}
 .mod[aria-pressed="true"]::before{background:var(--green)}
 .mod[style*="cloud"]::before,.mod[style*="more"]::before{right:-13px;top:50%;width:13px;height:1px}
 .mod[style*="tools"]::before,.mod[style*="market"]::before{left:-13px;top:50%;width:13px;height:1px}
-.mod[style*="trade"]::before,.mod[style*="business"]::before,.mod[style*="bank"]::before,.mod[style*="chain"]::before{top:-13px;left:50%;width:1px;height:13px}
+.mod[style*="trade"]::before,.mod[style*="business"]::before,.bank::before{top:-13px;left:50%;width:1px;height:13px}
 
 /* the core is the display */
 .core{
@@ -459,8 +464,8 @@ p{margin:0}
     "cloud more"
     "tools market"
     "trade business"
-    "bank chain";}
-  .mod::before{display:none}
+    "bank bank";}
+  .mod::before,.bank::before{display:none}
   .mod{min-height:0;padding:13px 14px 14px}
   .mod__nm{font-size:.95rem}
   .pos{grid-template-columns:1fr}
@@ -485,7 +490,7 @@ p{margin:0}
   .lang button{padding:4px 6px}
 }
 @media (max-width:359px){
-  .board{grid-template-columns:1fr;grid-template-areas:"core" "cloud" "more" "tools" "market" "trade" "business" "bank" "chain"}
+  .board{grid-template-columns:1fr;grid-template-areas:"core" "cloud" "more" "tools" "market" "trade" "business" "bank"}
 }
 
 @media (prefers-reduced-motion:reduce){
@@ -743,20 +748,20 @@ p{margin:0}
   <div class="wrap section">
     <div class="head">
       <div>
-        <p class="label" data-en="The product">O produto</p>
-        <h2 class="display">Tech N' Logic<sup style="font-size:.42em;vertical-align:super">®</sup></h2>
+        <p class="label" data-en="Products">Produtos</p>
+        <h2 class="display" data-en="Our own foundation, so you don't start from zero.">Uma base própria para não começar do zero.</h2>
       </div>
-      <p class="lede" data-en="A modular ecosystem, not a single program. A core, and everything that plugs into it. Pick a module to read what it does.">Um ecossistema modular, não um programa único. Um núcleo, e tudo que se conecta a ele. Escolha um módulo para ver o que ele faz.</p>
+      <p class="lede" data-en="The modular platform is researched and developed by Tech N' Logic® and sold by Fulltechware®. Pick a module to see which problem it solves.">A plataforma modular é pesquisada e desenvolvida pela Tech N' Logic® e comercializada pela Fulltechware®. Escolha um módulo para ver que problema ele resolve.</p>
     </div>
 
     <div class="board" id="board">
       <div class="core" id="core" aria-live="polite">
         <div class="core__top">
-          <span class="core__id" id="coreId">MÓDULO 01 / 09</span>
+          <span class="core__id" id="coreId">MÓDULO 01 / 08</span>
           <span class="core__badge" id="coreBadge">Núcleo</span>
         </div>
         <h3 class="core__nm" id="coreNm">Tech N' Core</h3>
-        <p class="core__ds" id="coreDs">Arquitetura modular e as funções essenciais do sistema. É o ponto onde todo o resto se conecta — e o que permite customizar sem reescrever.</p>
+        <p class="core__ds" id="coreDs">As funções que todo sistema precisa, já resolvidas. O resto se conecta a ele, e cada empresa personaliza sem reescrever tudo.</p>
         <ul class="core__tg" id="coreTg">
           <li>Arquitetura modular</li><li>Base do ecossistema</li><li>Customizável</li>
         </ul>
@@ -780,15 +785,17 @@ p{margin:0}
       <button type="button" class="mod" style="--a:business" data-key="business" aria-pressed="false">
         <span class="mod__id">07</span><span class="mod__nm">Tech N' Business</span><span class="mod__rl">ERP &amp; CRM</span>
       </button>
+      <div class="bank">
       <button type="button" class="mod" style="--a:bank" data-key="bank" aria-pressed="false">
         <span class="mod__id">08</span><span class="mod__nm">Tech Bank</span><span class="mod__rl">Financeiro</span>
       </button>
       <button type="button" class="mod mod--sub" style="--a:chain" data-key="chain" aria-pressed="false">
-        <span class="mod__id">09</span><span class="mod__nm">FullTech · FullChain</span><span class="mod__rl">Sub-módulos</span>
+        <span class="mod__id">08.1</span><span class="mod__nm">FullTech · FullChain</span><span class="mod__rl">Cripto &amp; blockchain</span>
       </button>
+      </div>
     </div>
 
-    <p class="board__note" data-en="FullTech and FullChain are part of Tech Bank. TECH is FullChain's native token.">FullTech e FullChain fazem parte do Tech Bank. TECH é o token nativo da FullChain.</p>
+    <p class="board__note" data-en="FullTech · FullChain is the cryptocurrency and blockchain application inside Tech Bank. Tech Bank and FullTech · FullChain are under research and development and are not an offer of financial services.">FullTech · FullChain é a aplicação de criptomoedas e blockchain dentro do Tech Bank. Tech Bank e FullTech · FullChain estão em pesquisa e desenvolvimento e não constituem oferta de serviços financeiros.</p>
   </div>
 </section>
 
@@ -965,11 +972,11 @@ p{margin:0}
       pt:{n:"Tech N' Business", r:"ERP & CRM", d:"ERP e CRM no mesmo sistema. Gestão da operação e do relacionamento com o cliente sem dois cadastros, dois logins e duas verdades.", t:["ERP","CRM","Operação"]},
       en:{n:"Tech N' Business", r:"ERP & CRM", d:"ERP and CRM in one system. Run operations and customer relationships without two databases, two logins and two versions of the truth.", t:["ERP","CRM","Operations"]} },
     { key:"bank", area:"bank", id:"08",
-      pt:{n:"Tech Bank", r:"Financeiro", d:"Plataforma financeira e aplicativo: pagamentos, transferências e gestão do dinheiro em uma interface segura e direta.", t:["Pagamentos","Transferências","App"]},
-      en:{n:"Tech Bank", r:"Financial", d:"A financial platform and mobile app: payments, transfers and money management in one secure, direct interface.", t:["Payments","Transfers","Mobile app"]} },
-    { key:"chain", area:"chain", id:"09", sub:true,
-      pt:{n:"FullTech · FullChain", r:"Sub-módulos", d:"FullTech é a exchange centralizada de ativos digitais, com ferramentas para iniciantes e avançados. FullChain é a blockchain própria, base para aplicações descentralizadas, com o token nativo TECH.", t:["Exchange","Blockchain","Token TECH"]},
-      en:{n:"FullTech · FullChain", r:"Sub-modules", d:"FullTech is the centralized digital-asset exchange, with tools for beginners and experts alike. FullChain is the in-house blockchain behind decentralized apps, with TECH as its native token.", t:["Exchange","Blockchain","TECH token"]} }
+      pt:{n:"Tech Bank", r:"Financeiro · P&D", d:"Projeto de plataforma financeira e aplicativo: pagamentos, transferências e gestão do dinheiro em uma interface segura e direta.", t:["Pagamentos","Transferências","App"]},
+      en:{n:"Tech Bank", r:"Financial · R&D", d:"A financial platform and mobile app project: payments, transfers and money management in one secure, direct interface.", t:["Payments","Transfers","Mobile app"]} },
+    { key:"chain", area:"chain", id:"08.1", sub:true,
+      pt:{n:"FullTech · FullChain", r:"Cripto & blockchain", d:"A aplicação de criptomoedas e blockchain da Fulltechware®, parte do Tech Bank. FullTech é a frente de ativos digitais; FullChain é a blockchain própria, com o token nativo TECH.", t:["Parte do Tech Bank","Criptomoedas","Blockchain"]},
+      en:{n:"FullTech · FullChain", r:"Crypto & blockchain", d:"Fulltechware®'s cryptocurrency and blockchain application, part of Tech Bank. FullTech is the digital-asset side; FullChain is the in-house blockchain, with TECH as its native token.", t:["Part of Tech Bank","Cryptocurrency","Blockchain"]} }
   ];
 
   var CORE = {
@@ -1010,7 +1017,7 @@ p{margin:0}
 
   function paintCore(animate){
     var d = data(current);
-    coreId.textContent = (lang === "pt" ? "MÓDULO " : "MODULE ") + idOf(current) + " / 09";
+    coreId.textContent = (lang === "pt" ? "MÓDULO " : "MODULE ") + idOf(current) + " / 08";
     coreBadge.textContent = d.r;
     coreNm.textContent = d.n;
     coreDs.textContent = d.d;
